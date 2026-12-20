@@ -1,0 +1,3 @@
+# Protege o desktop XFCE contra travamento quando RAM + ZRAM ficam quase cheios.
+# Encerra apenas o processo vilão (ex: aba pesada do navegador) antes de congelar o sistema.
+EARLYOOM_ARGS="-r 3600 -m 5 -s 10 --avoid '(^|/)(init|systemd|Xorg|xfwm4|xfce4-session|xfce4-panel|lightdm)$' --prefer '(^|/)(brave|chrome|chromium|firefox|Web Content|electron)$'"

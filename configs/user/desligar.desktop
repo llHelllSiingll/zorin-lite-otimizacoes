@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Desligar / Reiniciar
+Comment=Abre as opções de energia (Desligar, Reiniciar, Suspender, Sair)
+Exec=xfce4-session-logout
+Icon=system-shutdown-symbolic
+Terminal=false
+StartupNotify=false

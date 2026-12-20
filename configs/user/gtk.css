@@ -1,0 +1,18 @@
+/* ============================================================================
+ * Acabamento limpo dos botões na dock e barra superior (XFCE 4.20 / ZorinBlue-Light)
+ * Remove blocos brancos quadrados nos botões e deixa o fundo vidro unificado.
+ * ============================================================================ */
+.xfce4-panel.background button {
+  border-radius: 10px;
+  margin: 2px 2px;
+  background-color: transparent;
+}
+
+.xfce4-panel.background button:hover {
+  background-color: rgba(18, 51, 84, 0.12);
+}
+
+.xfce4-panel.background button:active,
+.xfce4-panel.background button:checked {
+  background-color: rgba(18, 51, 84, 0.18);
+}

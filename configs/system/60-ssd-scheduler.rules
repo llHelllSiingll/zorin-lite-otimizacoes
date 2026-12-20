@@ -1,0 +1,2 @@
+# Usa scheduler 'none' em SSDs (rotational==0) para reduzir latência de I/O
+ACTION=="add|change", KERNEL=="sd[a-z]|nvme[0-9]n[0-9]", ATTR{queue/rotational}=="0", ATTR{queue/scheduler}="none"
